@@ -5,7 +5,12 @@ function sayName(){
     console.log('My Name is ' + name1)
 }
 
-
 function newFunction(){
     console.log('hi this is new function')
 }
+
+function isAbove18(){
+    return age >= 18
+}
+
+
