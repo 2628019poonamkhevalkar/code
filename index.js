@@ -6,4 +6,6 @@ function sayName(){
 }
 
 
-
+function newFunction(){
+    console.log('hi this is new function')
+}
