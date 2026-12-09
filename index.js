@@ -9,8 +9,6 @@ function newFunction(){
     console.log('hi this is new function')
 }
 
-function isAbove18(){
-    return age >= 18
-}
+
 
 
